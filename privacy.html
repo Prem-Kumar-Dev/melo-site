@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Melo Privacy Policy</title>
-<meta name="description" content="Privacy policy for Melo, the mood-aware EPUB reader for iPhone and iPad.">
+<meta name="description" content="Privacy policy for Melo, the mood-aware EPUB reader for iPhone, iPad and Android.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: 16 October 2026 · Applies to the Melo app for iPhone and iPad</p>
+  <p class="meta">Effective date: 22 December 2026 · Applies to the Melo app for iPhone, iPad and Android</p>
 
   <div class="summary">
     <p><strong>In short:</strong> Melo doesn't collect any personal data. It has no accounts, no analytics, no advertising and no tracking, and the app doesn't connect to the internet. Your books, bookmarks and settings stay on your device.</p>
@@ -29,7 +29,7 @@
   <h2>Information that stays on your device</h2>
   <p>To work, Melo stores the following <em>only on your device</em>, inside the app's own storage:</p>
   <ul>
-    <li><strong>Books.</strong> The sample books, and any EPUB files you import, are converted to text and kept in Melo's Documents folder, together with a cover image if the book has one. This folder is visible to you in the Files app under "On My iPhone" (or "On My iPad") › Melo.</li>
+    <li><strong>Books.</strong> The sample books, and any EPUB files you import, are converted to text and kept in Melo's Documents folder, together with a cover image if the book has one. On iPhone and iPad this folder is visible to you in the Files app under "On My iPhone" (or "On My iPad") › Melo. On Android, books are kept in Melo's private app storage, which other apps can't read.</li>
     <li><strong>Reading data.</strong> Reading progress, bookmarks and the short text snippet saved with each bookmark.</li>
     <li><strong>Settings.</strong> Theme, text size, font, spacing, reading zone, companion style and similar preferences.</li>
   </ul>
@@ -37,21 +37,22 @@
 
   <h2>On-device analysis</h2>
   <ul>
-    <li><strong>Mood ambience.</strong> Melo scores the emotional tone of each paragraph using Apple's NaturalLanguage framework, which runs on your device.</li>
-    <li><strong>Analyze Context.</strong> When you choose "Analyze Context", the text you selected and the book and chapter title are processed by Apple's on-device Foundation Models framework (Apple Intelligence) on supported devices. Melo doesn't send this text to me or to any server, and doesn't keep the selection or the result after you close the analysis.</li>
+    <li><strong>Mood ambience.</strong> Melo scores the emotional tone of each paragraph on your device. On iPhone and iPad it uses Apple's NaturalLanguage framework. On Android it uses Melo's own emotion model, which is built into the app and runs on your device with Google's LiteRT library. The Android app doesn't have permission to use the internet.</li>
+    <li><strong>Analyze Context (iPhone and iPad).</strong> When you choose "Analyze Context", the text you selected and the book and chapter title are processed by Apple's on-device Foundation Models framework (Apple Intelligence) on supported devices. Melo doesn't send this text to me or to any server, and doesn't keep the selection or the result after you close the analysis.</li>
   </ul>
 
   <h2>Sharing with third parties</h2>
-  <p>Melo doesn't share data with anyone, because it doesn't collect any. Melo includes the open-source ZIPFoundation library to open EPUB files on your device; it doesn't collect or transmit data.</p>
+  <p>Melo doesn't share data with anyone, because it doesn't collect any. On iPhone and iPad, Melo includes the open-source ZIPFoundation library to open EPUB files. On Android, it includes Google's open-source LiteRT library to run the emotion model. Neither collects or transmits data.</p>
 
-  <h2>Information Apple may provide</h2>
+  <h2>Information Apple and Google may provide</h2>
   <p>If you've chosen to share analytics with app developers in your device's settings, Apple may provide me with crash reports and aggregated usage statistics for Melo. Apple controls this under its own privacy policy, and you can turn it off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
+  <p>On Android, if you've allowed your device to send usage and diagnostics data to Google, Google may show me crash reports and aggregated statistics for Melo in Google Play Console, such as install counts and crash rates. Google controls this under its own privacy policy, and you can turn it off in your device's Google settings under Usage &amp; diagnostics.</p>
 
   <h2>Backups</h2>
-  <p>If you back up your device with iCloud or a computer, Melo's on-device data may be included in that backup, as with other apps. Backups are governed by your device settings and Apple's terms, not by Melo.</p>
+  <p>If you back up your device with iCloud or a computer, or use Android's backup to your Google Account, Melo's on-device data may be included in that backup, as with other apps. Backups are governed by your device settings and Apple's or Google's terms, not by Melo.</p>
 
   <h2>Keeping and deleting your data</h2>
-  <p>Your data stays on your device until you remove it. To delete a book, touch and hold its cover in the library and choose "Remove from Library". To delete everything Melo has stored, delete the app from your device.</p>
+  <p>Your data stays on your device until you remove it. To delete a book, touch and hold its cover in the library and choose "Remove from Library". To delete everything Melo has stored, delete the app from your device. On Android you can also clear it in Settings › Apps › Melo › Storage › Clear storage.</p>
 
   <h2>Children</h2>
   <p>Melo doesn't knowingly collect personal information from anyone, including children.</p>
