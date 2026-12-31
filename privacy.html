@@ -14,7 +14,7 @@
 </header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: 22 December 2026 · Applies to the Melo app for iPhone, iPad and Android</p>
+  <p class="meta">Effective date: 31 December 2026 · Applies to the Melo app for iPhone, iPad and Android</p>
 
   <div class="summary">
     <p><strong>In short:</strong> Melo doesn't collect any personal data. It has no accounts, no analytics, no advertising and no tracking, and the app doesn't connect to the internet. Your books, bookmarks and settings stay on your device.</p>
@@ -24,7 +24,7 @@
   <p>Melo is developed and published by Prem Kumar, an individual developer ("I", "me"). You can contact me at <a href="mailto:krprem514@gmail.com">krprem514@gmail.com</a>.</p>
 
   <h2>Information Melo collects</h2>
-  <p>None. Melo doesn't send any information about you, your device, or what you read to me or to anyone else. There is no sign-in, and Melo contains no analytics, advertising, crash-reporting or tracking code. The Privacy Policy and Support links in Melo's About screen open this website in your web browser.</p>
+  <p>None. Melo doesn't send any information about you, your device, or what you read to me or to anyone else. There is no sign-in, and Melo contains no analytics, advertising, crash-reporting or tracking code. On Android, adding Melo's optional reading voices goes through Google Play, as described below. The Privacy Policy and Support links in Melo's About screen open this website in your web browser.</p>
 
   <h2>Information that stays on your device</h2>
   <p>To work, Melo stores the following <em>only on your device</em>, inside the app's own storage:</p>
@@ -39,10 +39,14 @@
   <ul>
     <li><strong>Mood ambience.</strong> Melo scores the emotional tone of each paragraph on your device. On iPhone and iPad it uses Apple's NaturalLanguage framework. On Android it uses Melo's own emotion model, which is built into the app and runs on your device with Google's LiteRT library. The Android app doesn't have permission to use the internet.</li>
     <li><strong>Analyze Context (iPhone and iPad).</strong> When you choose "Analyze Context", the text you selected and the book and chapter title are processed by Apple's on-device Foundation Models framework (Apple Intelligence) on supported devices. Melo doesn't send this text to me or to any server, and doesn't keep the selection or the result after you close the analysis.</li>
+    <li><strong>Reading aloud (Android).</strong> Melo for Android can read your books aloud. Melo's own voices run on your device with Google's open-source MediaPipe library, and the text they read never leaves it. If you use your phone's own voice instead, Melo passes the text to the text-to-speech app on your phone, such as Google's, and only uses voices that work without the internet. That app has its own privacy policy.</li>
   </ul>
 
+  <h2>Downloading Melo's reading voices (Android)</h2>
+  <p>Melo's reading voices are optional. If you add them, Google Play downloads them for you. To send the right file, Google Play receives details about your device and your version of Melo. Melo tells it nothing about you or your books. Google handles this under its own <a href="https://policies.google.com/privacy">privacy policy</a>. You can remove the voices at any time in Melo's Read aloud settings.</p>
+
   <h2>Sharing with third parties</h2>
-  <p>Melo doesn't share data with anyone, because it doesn't collect any. On iPhone and iPad, Melo includes the open-source ZIPFoundation library to open EPUB files. On Android, it includes Google's open-source LiteRT library to run the emotion model. Neither collects or transmits data.</p>
+  <p>Melo doesn't share data with anyone, because it doesn't collect any. On iPhone and iPad, Melo includes the open-source ZIPFoundation library to open EPUB files. On Android, it includes Google's open-source LiteRT library to run the emotion model and MediaPipe library to run Melo's reading voices, and Google's Play delivery library to ask Google Play for those voices. ZIPFoundation, LiteRT and MediaPipe don't send any data from Melo. The Play delivery library is covered in the section above.</p>
 
   <h2>Information Apple and Google may provide</h2>
   <p>If you've chosen to share analytics with app developers in your device's settings, Apple may provide me with crash reports and aggregated usage statistics for Melo. Apple controls this under its own privacy policy, and you can turn it off in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
